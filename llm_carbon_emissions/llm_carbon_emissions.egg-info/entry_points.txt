@@ -1,0 +1,2 @@
+[console_scripts]
+llm-carbon-calc = llm_carbon_emissions.main:main

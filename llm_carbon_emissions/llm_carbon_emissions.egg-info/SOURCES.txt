@@ -1,0 +1,13 @@
+README.md
+setup.py
+llm_carbon_emissions/__init__.py
+llm_carbon_emissions/api_client.py
+llm_carbon_emissions/calculator.py
+llm_carbon_emissions/dashboard.py
+llm_carbon_emissions/main.py
+llm_carbon_emissions.egg-info/PKG-INFO
+llm_carbon_emissions.egg-info/SOURCES.txt
+llm_carbon_emissions.egg-info/dependency_links.txt
+llm_carbon_emissions.egg-info/entry_points.txt
+llm_carbon_emissions.egg-info/requires.txt
+llm_carbon_emissions.egg-info/top_level.txt
