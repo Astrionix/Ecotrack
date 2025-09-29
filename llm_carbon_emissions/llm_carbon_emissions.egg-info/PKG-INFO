@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: llm_carbon_emissions
+Version: 0.1.0
+Requires-Python: >=3.8
+Requires-Dist: requests>=2.25.1
+Requires-Dist: streamlit>=1.10.0
+Requires-Dist: pandas>=1.3.0
+Requires-Dist: python-dotenv>=0.19.0
+Requires-Dist: plotly>=5.3.0
+Dynamic: requires-dist
+Dynamic: requires-python
